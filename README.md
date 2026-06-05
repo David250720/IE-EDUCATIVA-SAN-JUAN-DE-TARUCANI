@@ -1,0 +1,2 @@
+# IE-EDUCATIVA-SAN-JUAN-DE-TARUCANI
+github page
